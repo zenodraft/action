@@ -36,7 +36,7 @@ jobs:
           env:
             GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
             ZENODO_SANDBOX_ACCESS_TOKEN: ${{ secrets.ZENODO_SANDBOX_ACCESS_TOKEN }}
-          uses: zenodraft/action@0.13.3
+          uses: zenodraft/action@0.14.1
           with:
             concept: 1234567
             metadata: .zenodo.json
