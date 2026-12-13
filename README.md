@@ -1,4 +1,4 @@
-# `zenodraft/action@0.13.3` PRERELEASE
+# `zenodraft/action@0.14.1` PRERELEASE
 
 Automates drafting depositions on Zenodo or Zenodo Sandbox.
 
